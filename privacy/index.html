@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K5JTJHEZ1L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    // Consent Mode: no ad features anywhere; analytics needs opt-in in UK/EU/EEA/CH
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+    gtag('consent', 'default', { analytics_storage: 'denied', wait_for_update: 500, region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'] });
+    try { var c = localStorage.getItem('nt_consent'); if (c === 'granted' || c === 'denied') gtag('consent', 'update', { analytics_storage: c }); } catch (e) {}
+    gtag('js', new Date());
+    gtag('config', 'G-K5JTJHEZ1L');
+    // Named events for download / store / donate clicks
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (!a) return;
+      var url = a.href, m;
+      if (/obtainium/.test(url)) {
+        m = url.match(/github\.com\/[^\/]+\/([^\/]+)-releases/);
+        gtag('event', 'store_click', { app: m ? m[1] : '', store: 'obtainium', link_url: url });
+      } else if ((m = url.match(/github\.com\/[^\/]+\/([^\/]+)-releases\/releases\/.*\/download\/([^\/?#]+)/))) {
+        gtag('event', 'download', { app: m[1], file: m[2], store: 'github', link_url: url });
+      } else if ((m = url.match(/([a-z0-9-]+)\.itch\.io\/([^\/?#]+)/))) {
+        gtag('event', 'store_click', { app: m[2], store: 'itch.io', link_url: url });
+      } else if (/ko-fi\.com/.test(url)) {
+        gtag('event', 'donate_click', { store: 'ko-fi', link_url: url });
+      }
+    });
+  </script>
+  <script src="/consent.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — NoTech Studios</title>
+  <meta name="description" content="How NoTech Studios' website and Android apps handle your data: the games and most apps have no internet access at all, and nothing is sold or shared for advertising.">
+  <link rel="canonical" href="https://www.notechstudios.com/privacy/">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0d0d0d; color: #d8d8d8; line-height: 1.65; }
+    header { background: #111; border-bottom: 1px solid #222; padding: 28px 24px; text-align: center; }
+    header a { color: #f0f0f0; text-decoration: none; font-weight: 700; font-size: 1.1rem; }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 24px 48px; }
+    h1 { color: #f0f0f0; font-size: 2rem; letter-spacing: -0.5px; margin-bottom: 4px; }
+    .updated { color: #666; font-size: 0.85rem; margin-bottom: 24px; }
+    h2 { color: #f0f0f0; font-size: 1.25rem; margin: 36px 0 10px; padding-top: 8px; border-top: 1px solid #1a1a1a; }
+    h3 { color: #f0f0f0; font-size: 1rem; margin: 22px 0 6px; }
+    p, li { font-size: 0.95rem; }
+    p { margin-bottom: 12px; }
+    ul { margin: 0 0 12px 22px; }
+    li { margin-bottom: 6px; }
+    a { color: #6aa8ff; }
+    .summary { background: #151515; border: 1px solid #222; border-radius: 12px; padding: 16px 20px; margin: 8px 0 8px; }
+    .summary li { margin-bottom: 4px; }
+    table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #1f1f1f; vertical-align: top; }
+    th { color: #f0f0f0; font-weight: 600; }
+    footer { border-top: 1px solid #1a1a1a; text-align: center; padding: 24px; font-size: 0.8rem; color: #444; }
+    footer a { color: #666; }
+  </style>
+</head>
+<body>
+
+<header><a href="https://www.notechstudios.com/">NoTech Studios</a></header>
+
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: December 12, 2026</p>
+
+  <p>This policy covers the NoTech Studios website (www.notechstudios.com) and all apps and games published by NoTech Studios, an independent developer. Unless an app's section below says otherwise, our apps collect no personal data, contain no ads, analytics or tracking, and send nothing to us.</p>
+
+  <div class="summary">
+    <strong>In short</strong>
+    <ul>
+      <li>Our games, Onlight and Range Gauge <strong>have no internet access at all</strong>. They cannot send anything anywhere.</li>
+      <li>None of our apps contain ads, analytics or tracking, and we don't ask for accounts.</li>
+      <li>LockCaster connects only to the places you choose (your shares, your TVs, your own relay) and never to us.</li>
+      <li>The website uses Google Analytics to count visits and downloads. In the UK, EU, EEA and Switzerland it only does so if you accept.</li>
+      <li>We never sell your data or share it for advertising.</li>
+    </ul>
+  </div>
+
+  <h2>Our apps and games</h2>
+
+  <table>
+    <tr><th>App</th><th>Internet access</th><th>Phone permissions</th></tr>
+    <tr><td>Ballerz Jam Ultimate Edition</td><td>None</td><td>None</td></tr>
+    <tr><td>Stardomain Strike</td><td>None</td><td>None</td></tr>
+    <tr><td>Onlight</td><td>None</td><td>Flashlight/camera, microphone</td></tr>
+    <tr><td>Range Gauge</td><td>None</td><td>Camera</td></tr>
+    <tr><td>LockCaster</td><td>Yes, only to destinations you choose</td><td>Camera, microphone, notifications</td></tr>
+  </table>
+
+  <h3>Ballerz Jam Ultimate Edition and Stardomain Strike</h3>
+  <p>The games request no permissions and have no internet access. Settings and game progress are saved only on your device and are removed when you uninstall the game.</p>
+
+  <h3>Onlight</h3>
+  <ul>
+    <li><strong>Camera / flashlight:</strong> used only to switch the flashlight on and off. Onlight never takes pictures or video.</li>
+    <li><strong>Microphone:</strong> used only for voice commands, and only while voice control is turned on. Onlight records and stores nothing. To recognize what you say, it uses your phone's built-in speech recognition service (on most phones, Google's). Depending on your phone and settings, that service may process the audio on Google's servers under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. Onlight itself has no internet access.</li>
+    <li>Your settings (mode, effect, strobe speed, voice on/off) are saved only on your device.</li>
+  </ul>
+
+  <h3>Range Gauge</h3>
+  <ul>
+    <li><strong>Camera:</strong> used to measure distance. Camera images are processed live on your device and are never saved or sent by Range Gauge, which has no internet access.</li>
+    <li>This application runs on Google Play Services for AR (ARCore), which is provided by Google LLC and governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. ARCore is installed and updated separately from Range Gauge.</li>
+  </ul>
+
+  <h3>LockCaster</h3>
+  <p>LockCaster is a secure media player. It needs the network to reach your files and your screens, but it connects only to:</p>
+  <ul>
+    <li><strong>Storage you add yourself:</strong> network shares (SMB) and WebDAV servers, such as a router drive, NAS or Nextcloud.</li>
+    <li><strong>Devices on your home network:</strong> TVs, speakers and streaming devices it finds for casting, and devices you choose to share with.</li>
+    <li><strong>Your own LockCaster home relay</strong>, if you install one for access away from home. The relay runs on your own computer, and the connection is encrypted.</li>
+    <li><strong>GitHub</strong>, only when you tap "Check for updates", to read the latest version number. Nothing about you, your phone or your files is sent.</li>
+  </ul>
+  <p>LockCaster has no server of ours to talk to: NoTech Studios never receives your files, passwords, viewing history or anything else.</p>
+  <ul>
+    <li><strong>Passwords and connection details</strong> you save are stored on your device, encrypted with a key kept in Android's secure keystore.</li>
+    <li><strong>Encrypted containers</strong> (VeraCrypt, Cryptomator, protected archives) are unlocked on your device. Their passwords are never saved.</li>
+    <li><strong>Camera:</strong> used to scan the pairing QR code for the home relay, and to record video messages or go live to your own TVs when you choose to.</li>
+    <li><strong>Microphone:</strong> used only for voice and video messages and going live, when you start them. Recordings are temporary and sent only to the devices you pick.</li>
+    <li><strong>Notifications:</strong> show that playback, sharing or an unlocked container is active.</li>
+  </ul>
+  <p>The LockCaster app for Fire TV only receives what you cast to it from your own phone on your home network.</p>
+
+  <h3>Where you get the apps</h3>
+  <p>Downloads are served by GitHub, and may also be available through Obtainium, itch.io or other app stores. Those services handle the download under their own privacy policies (for example <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's</a> and <a href="https://itch.io/docs/legal/privacy-policy">itch.io's</a>). We only see total download counts, never who downloaded.</p>
+
+  <h2>This website</h2>
+  <h3>Google Analytics</h3>
+  <p>We use Google Analytics to understand how many people visit, which pages they view, where they came from (for example a search engine or a link), roughly which country they are in, what kind of device they use, and which download, store and donation buttons they click. This helps us decide what to build next. We have turned off Google's advertising features (ads personalization and ad data), so this data is not used for ads.</p>
+  <p>Google Analytics uses cookies and processes your IP address to work out an approximate location. Google does not log or store IP addresses in Google Analytics 4. We keep detailed analytics data for 14 months. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from sites that use its services</a>.</p>
+
+  <h3>Your choice (UK, EU, EEA and Switzerland)</h3>
+  <p>If you visit from the UK, EU, EEA or Switzerland, Google Analytics stores no cookies unless you click <strong>Accept</strong> on the banner. You can change your choice at any time with the <strong>Cookie settings</strong> link at the bottom of each page. Your choice is remembered in your browser's local storage, not in a cookie. Anyone, anywhere, can also block analytics with a content blocker or their browser's tracking protection.</p>
+
+  <h3>Hosting and links</h3>
+  <p>The website is hosted on GitHub Pages. GitHub may record visitors' IP addresses for security purposes under its own privacy statement. Links to Ko-fi, itch.io, GitHub and Obtainium take you to those services, which have their own privacy policies.</p>
+
+  <h2>Children</h2>
+  <p>Our apps don't collect personal information from anyone, including children. The website's analytics is not directed at children and is not used to identify anyone.</p>
+
+  <h2>Your rights</h2>
+  <p>Because our apps send us nothing, we hold no personal data about app users. Website analytics data is pseudonymous (we can't tell who you are from it). If you have a question, or want to exercise your rights under data protection laws such as the GDPR, contact us and we'll do what we can.</p>
+
+  <h2>Changes</h2>
+  <p>If our apps or this website start handling data differently, we'll update this page and the date at the top.</p>
+
+  <h2>Contact</h2>
+  <p>NoTech Studios — <a href="mailto:notechstudios@gmail.com">notechstudios@gmail.com</a></p>
+</main>
+
+<footer>
+  &copy; 2026 NoTech Studios &nbsp;·&nbsp; <a href="https://www.notechstudios.com/">Home</a>
+</footer>
+
+</body>
+</html>
