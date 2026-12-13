@@ -24,6 +24,8 @@
         gtag('event', 'download', { app: m[1], file: m[2], store: 'github', link_url: url });
       } else if ((m = url.match(/([a-z0-9-]+)\.itch\.io\/([^\/?#]+)/))) {
         gtag('event', 'store_click', { app: m[2], store: 'itch.io', link_url: url });
+      } else if (/\.itch\.io/.test(url)) {
+        gtag('event', 'store_click', { app: 'all-games', store: 'itch.io', link_url: url });
       } else if (/ko-fi\.com/.test(url)) {
         gtag('event', 'donate_click', { store: 'ko-fi', link_url: url });
       }
@@ -94,6 +96,9 @@
     }
 
     .section-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
       font-size: 0.75rem;
       font-weight: 600;
       letter-spacing: 0.1em;
@@ -102,6 +107,16 @@
       padding: 28px 32px 12px;
       max-width: 720px;
       margin: 0 auto;
+    }
+
+    .section-link {
+      color: #fa5c5c;
+      text-decoration: none;
+      letter-spacing: 0.05em;
+    }
+
+    .section-link:hover {
+      text-decoration: underline;
     }
 
     .app-list {
@@ -204,7 +219,7 @@
   </div>
 </header>
 
-<div class="section-title">Games</div>
+<div class="section-title"><span>Games</span><a class="section-link" href="https://notechstudios.itch.io/">Also on itch.io &rarr;</a></div>
 <div class="app-list">
   <a class="app-row" href="https://www.notechstudios.com/stardomain-releases/">
     <img src="stardomain_icon.png" alt="Stardomain Strike icon" />
