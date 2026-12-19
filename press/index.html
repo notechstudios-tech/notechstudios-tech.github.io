@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K5JTJHEZ1L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    // Consent Mode: no ad features anywhere; analytics needs opt-in in UK/EU/EEA/CH
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+    gtag('consent', 'default', { analytics_storage: 'denied', wait_for_update: 500, region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'] });
+    try { var c = localStorage.getItem('nt_consent'); if (c === 'granted' || c === 'denied') gtag('consent', 'update', { analytics_storage: c }); } catch (e) {}
+    gtag('js', new Date());
+    gtag('config', 'G-K5JTJHEZ1L');
+    // Named events for download / store / donate clicks
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (!a) return;
+      var url = a.href, m;
+      if (/obtainium/.test(url)) {
+        m = url.match(/github\.com\/[^\/]+\/([^\/]+)-releases/);
+        gtag('event', 'store_click', { app: m ? m[1] : '', store: 'obtainium', link_url: url });
+      } else if ((m = url.match(/github\.com\/[^\/]+\/([^\/]+)-releases\/releases\/.*\/download\/([^\/?#]+)/))) {
+        gtag('event', 'download', { app: m[1], file: m[2], store: 'github', link_url: url });
+      } else if ((m = url.match(/([a-z0-9-]+)\.itch\.io\/([^\/?#]+)/))) {
+        gtag('event', 'store_click', { app: m[2], store: 'itch.io', link_url: url });
+      } else if (/\.itch\.io/.test(url)) {
+        gtag('event', 'store_click', { app: 'all-games', store: 'itch.io', link_url: url });
+      } else if (/ko-fi\.com/.test(url)) {
+        gtag('event', 'donate_click', { store: 'ko-fi', link_url: url });
+      }
+    });
+  </script>
+  <script src="/consent.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Press Kit — NoTech Studios</title>
+  <meta name="description" content="Press kit for NoTech Studios: descriptions, logos, icons and screenshots for our free Android apps and games, free to use when writing about them." />
+  <link rel="canonical" href="https://www.notechstudios.com/press/" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0d0d0d; color: #d8d8d8; line-height: 1.6; }
+    header { background: #111; border-bottom: 1px solid #222; padding: 28px 24px; text-align: center; }
+    header a { color: #f0f0f0; text-decoration: none; font-weight: 700; font-size: 1.1rem; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 24px 48px; }
+    h1 { color: #f0f0f0; font-size: 2rem; letter-spacing: -0.5px; margin-bottom: 8px; }
+    h2 { color: #f0f0f0; font-size: 1.15rem; }
+    p { font-size: 0.95rem; margin-bottom: 10px; }
+    a { color: #6aa8ff; }
+    .intro { color: #999; }
+    .studio { background: #151515; border: 1px solid #222; border-radius: 12px; padding: 18px 20px; margin: 20px 0 8px; }
+    .studio dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; font-size: 0.92rem; margin-top: 10px; }
+    .studio dt { color: #888; }
+    .item { border-top: 1px solid #1a1a1a; padding: 28px 0 8px; }
+    .item-head { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
+    .icon { width: 64px; height: 64px; border-radius: 14px; }
+    .kind { color: #777; font-size: 0.85rem; margin: 2px 0 0; }
+    .links { font-size: 0.9rem; }
+    .shots { display: flex; gap: 10px; overflow-x: auto; padding: 4px 0 12px; }
+    .shots img { height: 220px; width: auto; border-radius: 8px; border: 1px solid #222; display: block; }
+    footer { border-top: 1px solid #1a1a1a; text-align: center; padding: 24px; font-size: 0.8rem; color: #444; }
+    footer a { color: #666; }
+  </style>
+</head>
+<body>
+<header><a href="https://www.notechstudios.com/">NoTech Studios</a></header>
+<main>
+  <h1>Press Kit</h1>
+  <p class="intro">Writing about our apps or games? You're welcome to use any of the text, icons and screenshots on this page. Click a screenshot for the full-size image.</p>
+
+  <section class="studio">
+    <h2>NoTech Studios</h2>
+    <p>An independent developer making free apps and games for Android and the web. No ads, no accounts, and nothing tracks you.</p>
+    <dl>
+      <dt>Website</dt><dd><a href="https://www.notechstudios.com/">www.notechstudios.com</a></dd>
+      <dt>Games</dt><dd><a href="https://notechstudios.itch.io/">notechstudios.itch.io</a></dd>
+      <dt>Downloads</dt><dd><a href="https://github.com/notechstudios-tech">GitHub</a>, also available through Obtainium</dd>
+      <dt>Contact</dt><dd><a href="mailto:notechstudios@gmail.com">notechstudios@gmail.com</a></dd>
+      <dt>Logo</dt><dd><a href="https://www.notechstudios.com/logo.png" download>logo.png</a></dd>
+    </dl>
+  </section>
+
+  <section class="item">
+    <div class="item-head"><img class="icon" src="/quest_icon.png" alt="Quest of the Last Machine icon" /><div><h2>Quest of the Last Machine</h2><p class="kind">Game · Browser &amp; Android · Free · No ads</p></div></div>
+    <p>Wake alone on a dead world, rebuild your ship, and cross the galaxy to learn what you are. A narrated point-and-click adventure you can play in your browser or on Android.</p>
+    <p class="links"><a href="https://www.notechstudios.com/quest-of-the-last-machine-releases/">Website</a> · <a href="https://www.notechstudios.com/quest_icon.png" download>Icon (PNG)</a> · <a href="https://notechstudios.itch.io/quest-of-the-last-machine">itch.io</a></p>
+    <div class="shots"><a href="https://www.notechstudios.com/quest-of-the-last-machine-releases/screenshot1.png"><img src="https://www.notechstudios.com/quest-of-the-last-machine-releases/screenshot1.png" alt="Quest of the Last Machine screenshot 1" loading="lazy" /></a><a href="https://www.notechstudios.com/quest-of-the-last-machine-releases/screenshot2.png"><img src="https://www.notechstudios.com/quest-of-the-last-machine-releases/screenshot2.png" alt="Quest of the Last Machine screenshot 2" loading="lazy" /></a><a href="https://www.notechstudios.com/quest-of-the-last-machine-releases/screenshot3.png"><img src="https://www.notechstudios.com/quest-of-the-last-machine-releases/screenshot3.png" alt="Quest of the Last Machine screenshot 3" loading="lazy" /></a><a href="https://www.notechstudios.com/quest-of-the-last-machine-releases/screenshot4.png"><img src="https://www.notechstudios.com/quest-of-the-last-machine-releases/screenshot4.png" alt="Quest of the Last Machine screenshot 4" loading="lazy" /></a><a href="https://www.notechstudios.com/quest-of-the-last-machine-releases/screenshot5.png"><img src="https://www.notechstudios.com/quest-of-the-last-machine-releases/screenshot5.png" alt="Quest of the Last Machine screenshot 5" loading="lazy" /></a><a href="https://www.notechstudios.com/quest-of-the-last-machine-releases/screenshot6.png"><img src="https://www.notechstudios.com/quest-of-the-last-machine-releases/screenshot6.png" alt="Quest of the Last Machine screenshot 6" loading="lazy" /></a><a href="https://www.notechstudios.com/quest-of-the-last-machine-releases/screenshot7.png"><img src="https://www.notechstudios.com/quest-of-the-last-machine-releases/screenshot7.png" alt="Quest of the Last Machine screenshot 7" loading="lazy" /></a><a href="https://www.notechstudios.com/quest-of-the-last-machine-releases/screenshot8.png"><img src="https://www.notechstudios.com/quest-of-the-last-machine-releases/screenshot8.png" alt="Quest of the Last Machine screenshot 8" loading="lazy" /></a></div>
+  </section>
+  <section class="item">
+    <div class="item-head"><img class="icon" src="/stardomain_icon.png" alt="Stardomain Strike icon" /><div><h2>Stardomain Strike</h2><p class="kind">Game · Android · Free · No ads</p></div></div>
+    <p>Command an empire across a living galaxy. Capture stars, send fleets, fight dynamic ship battles, and research technology in this turn-based conquest game.</p>
+    <p class="links"><a href="https://www.notechstudios.com/stardomain-releases/">Website</a> · <a href="https://www.notechstudios.com/stardomain_icon.png" download>Icon (PNG)</a> · <a href="https://notechstudios.itch.io/stardomain-strike">itch.io</a></p>
+    <div class="shots"><a href="https://www.notechstudios.com/stardomain-releases/screenshot1.png"><img src="https://www.notechstudios.com/stardomain-releases/screenshot1.png" alt="Stardomain Strike screenshot 1" loading="lazy" /></a><a href="https://www.notechstudios.com/stardomain-releases/screenshot2.png"><img src="https://www.notechstudios.com/stardomain-releases/screenshot2.png" alt="Stardomain Strike screenshot 2" loading="lazy" /></a><a href="https://www.notechstudios.com/stardomain-releases/screenshot3.png"><img src="https://www.notechstudios.com/stardomain-releases/screenshot3.png" alt="Stardomain Strike screenshot 3" loading="lazy" /></a><a href="https://www.notechstudios.com/stardomain-releases/screenshot4.png"><img src="https://www.notechstudios.com/stardomain-releases/screenshot4.png" alt="Stardomain Strike screenshot 4" loading="lazy" /></a></div>
+  </section>
+  <section class="item">
+    <div class="item-head"><img class="icon" src="/ballerz_icon.png" alt="Ballerz Jam Ultimate Edition icon" /><div><h2>Ballerz Jam Ultimate Edition</h2><p class="kind">Game · Android · Free · No ads</p></div></div>
+    <p>Tap to destroy balls across 98 levels of escalating chaos. Protect your player, hit targets, and chase the high score.</p>
+    <p class="links"><a href="https://www.notechstudios.com/ballerz-releases/">Website</a> · <a href="https://www.notechstudios.com/ballerz_icon.png" download>Icon (PNG)</a> · <a href="https://notechstudios.itch.io/ballerz-jam">itch.io</a></p>
+    <div class="shots"><a href="https://www.notechstudios.com/ballerz-releases/screenshot1.png"><img src="https://www.notechstudios.com/ballerz-releases/screenshot1.png" alt="Ballerz Jam Ultimate Edition screenshot 1" loading="lazy" /></a><a href="https://www.notechstudios.com/ballerz-releases/screenshot2.png"><img src="https://www.notechstudios.com/ballerz-releases/screenshot2.png" alt="Ballerz Jam Ultimate Edition screenshot 2" loading="lazy" /></a></div>
+  </section>
+  <section class="item">
+    <div class="item-head"><img class="icon" src="/lockcaster_icon.png" alt="LockCaster icon" /><div><h2>LockCaster</h2><p class="kind">App · Android 10+ · Free · No ads</p></div></div>
+    <p>A free media player that plays videos, music, photos and documents from your phone, USB drives and network shares, and casts them to your TV (Chromecast, Roku, Fire TV, DLNA). It can also open encrypted VeraCrypt and Cryptomator folders, and reach your media from anywhere through a free relay on your own computer.</p>
+    <p class="links"><a href="https://www.notechstudios.com/lockcaster-releases/">Website</a> · <a href="https://www.notechstudios.com/lockcaster_icon.png" download>Icon (PNG)</a></p>
+    <div class="shots"><a href="https://www.notechstudios.com/lockcaster-releases/screenshot1.png"><img src="https://www.notechstudios.com/lockcaster-releases/screenshot1.png" alt="LockCaster screenshot 1" loading="lazy" /></a><a href="https://www.notechstudios.com/lockcaster-releases/screenshot2.png"><img src="https://www.notechstudios.com/lockcaster-releases/screenshot2.png" alt="LockCaster screenshot 2" loading="lazy" /></a><a href="https://www.notechstudios.com/lockcaster-releases/screenshot3.png"><img src="https://www.notechstudios.com/lockcaster-releases/screenshot3.png" alt="LockCaster screenshot 3" loading="lazy" /></a><a href="https://www.notechstudios.com/lockcaster-releases/screenshot4.png"><img src="https://www.notechstudios.com/lockcaster-releases/screenshot4.png" alt="LockCaster screenshot 4" loading="lazy" /></a><a href="https://www.notechstudios.com/lockcaster-releases/screenshot5.png"><img src="https://www.notechstudios.com/lockcaster-releases/screenshot5.png" alt="LockCaster screenshot 5" loading="lazy" /></a><a href="https://www.notechstudios.com/lockcaster-releases/screenshot6.png"><img src="https://www.notechstudios.com/lockcaster-releases/screenshot6.png" alt="LockCaster screenshot 6" loading="lazy" /></a></div>
+  </section>
+  <section class="item">
+    <div class="item-head"><img class="icon" src="/range_gauge_icon.png" alt="Range Gauge icon" /><div><h2>Range Gauge</h2><p class="kind">App · Android 7+, ARCore · Free · No ads</p></div></div>
+    <p>Measure the distance to anything by pointing your phone's camera at it, using ARCore depth sensing. Includes night vision and digital zoom, and works offline.</p>
+    <p class="links"><a href="https://www.notechstudios.com/range-gauge-releases/">Website</a> · <a href="https://www.notechstudios.com/range_gauge_icon.png" download>Icon (PNG)</a></p>
+    <div class="shots"><a href="https://www.notechstudios.com/range-gauge-releases/screenshot1.jpg"><img src="https://www.notechstudios.com/range-gauge-releases/screenshot1.jpg" alt="Range Gauge screenshot 1" loading="lazy" /></a><a href="https://www.notechstudios.com/range-gauge-releases/screenshot2.jpg"><img src="https://www.notechstudios.com/range-gauge-releases/screenshot2.jpg" alt="Range Gauge screenshot 2" loading="lazy" /></a></div>
+  </section>
+  <section class="item">
+    <div class="item-head"><img class="icon" src="/onlight_icon.png" alt="Onlight icon" /><div><h2>Onlight</h2><p class="kind">App · Android 6+ · Free · No ads</p></div></div>
+    <p>A flashlight you control with your voice. Includes strobe, Morse code, and a light that flashes along as you talk. Works offline.</p>
+    <p class="links"><a href="https://www.notechstudios.com/onlight-releases/">Website</a> · <a href="https://www.notechstudios.com/onlight_icon.png" download>Icon (PNG)</a></p>
+    <div class="shots"><a href="https://www.notechstudios.com/onlight-releases/screenshot1.png"><img src="https://www.notechstudios.com/onlight-releases/screenshot1.png" alt="Onlight screenshot 1" loading="lazy" /></a><a href="https://www.notechstudios.com/onlight-releases/screenshot2.png"><img src="https://www.notechstudios.com/onlight-releases/screenshot2.png" alt="Onlight screenshot 2" loading="lazy" /></a></div>
+  </section>
+</main>
+<footer>&copy; 2026 NoTech Studios &nbsp;·&nbsp; <a href="https://www.notechstudios.com/privacy/">Privacy Policy</a></footer>
+</body>
+</html>
