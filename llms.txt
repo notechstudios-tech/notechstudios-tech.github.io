@@ -1,0 +1,34 @@
+# NoTech Studios
+
+> NoTech Studios is an independent developer of free Android apps and games. No ads, no accounts, no tracking. Apps install from GitHub releases (APK) or through Obtainium; games are also on itch.io. They are not on Google Play.
+
+## Apps
+
+- [LockCaster](https://www.notechstudios.com/lockcaster-releases/): Free Android media player. It plays videos, music, photos and PDFs from the phone, USB drives and network shares (SMB, WebDAV), and casts to TVs (Chromecast, Roku, Fire TV, DLNA). It also opens VeraCrypt containers and Cryptomator vaults, decrypting in memory only. Android 10+.
+- [Range Gauge](https://www.notechstudios.com/range-gauge-releases/): Measures the distance to an object using the phone camera and ARCore depth, with night vision and digital zoom. Works offline. Android 7+ with ARCore.
+- [Onlight](https://www.notechstudios.com/onlight-releases/): Flashlight controlled by voice ("turn on", "turn off"), with strobe (0–10 Hz), Morse code of spoken words, and a light that flashes along with your voice. Works offline. Android 6+.
+
+## Guides
+
+- [How to open a VeraCrypt container on Android](https://www.notechstudios.com/lockcaster-releases/guides/veracrypt-android/)
+- [How to open a Cryptomator vault on Android](https://www.notechstudios.com/lockcaster-releases/guides/cryptomator-android/)
+- [How to play media from a NAS, router USB drive or Nextcloud on Android](https://www.notechstudios.com/lockcaster-releases/guides/network-drive-android/)
+- [How to cast from Android to Roku, Fire TV, Chromecast or a smart TV](https://www.notechstudios.com/lockcaster-releases/guides/cast-to-tv/)
+- [How to reach your home media from anywhere on Android](https://www.notechstudios.com/lockcaster-releases/guides/remote-access/)
+- [How to measure distance with your phone's camera](https://www.notechstudios.com/range-gauge-releases/guides/measure-distance/)
+- [Does my phone support ARCore?](https://www.notechstudios.com/range-gauge-releases/guides/arcore-supported-phones/)
+- [Onlight voice commands](https://www.notechstudios.com/onlight-releases/guides/voice-commands/)
+- [How to send Morse code with your phone's flashlight](https://www.notechstudios.com/onlight-releases/guides/morse-code-flashlight/)
+
+## Games
+
+- [Quest of the Last Machine](https://www.notechstudios.com/quest-of-the-last-machine-releases/): Narrated point-and-click adventure. Play in the browser on itch.io, or on Android.
+- [Stardomain Strike](https://www.notechstudios.com/stardomain-releases/): Turn-based space conquest game for Android.
+- [Ballerz Jam Ultimate Edition](https://www.notechstudios.com/ballerz-releases/): Arcade tap game with 98 levels, for Android.
+
+## Optional
+
+- [Privacy policy](https://www.notechstudios.com/privacy/)
+- [Press kit](https://www.notechstudios.com/press/)
+- [itch.io page](https://notechstudios.itch.io/)
+- [GitHub releases](https://github.com/notechstudios-tech)
