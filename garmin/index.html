@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K5JTJHEZ1L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    // Consent Mode: no ad features anywhere; analytics needs opt-in in UK/EU/EEA/CH
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+    gtag('consent', 'default', { analytics_storage: 'denied', wait_for_update: 500, region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'] });
+    try { var c = localStorage.getItem('nt_consent'); if (c === 'granted' || c === 'denied') gtag('consent', 'update', { analytics_storage: c }); } catch (e) {}
+    gtag('js', new Date());
+    gtag('config', 'G-K5JTJHEZ1L');
+    // Named events for download / store / donate clicks
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (!a) return;
+      var url = a.href, m;
+      if (/obtainium/.test(url)) {
+        m = url.match(/github\.com\/[^\/]+\/([^\/]+)-releases/);
+        gtag('event', 'store_click', { app: m ? m[1] : '', store: 'obtainium', link_url: url });
+      } else if ((m = url.match(/github\.com\/[^\/]+\/([^\/]+)-releases\/releases\/.*\/download\/([^\/?#]+)/))) {
+        gtag('event', 'download', { app: m[1], file: m[2], store: 'github', link_url: url });
+      } else if ((m = url.match(/([a-z0-9-]+)\.itch\.io\/([^\/?#]+)/))) {
+        gtag('event', 'store_click', { app: m[2], store: 'itch.io', link_url: url });
+      } else if (/\.itch\.io/.test(url)) {
+        gtag('event', 'store_click', { app: 'all-games', store: 'itch.io', link_url: url });
+      } else if (/apps\.garmin\.com/.test(url)) {
+        gtag('event', 'store_click', { app: a.getAttribute('data-app') || '', store: 'garmin', link_url: url });
+      } else if (/ko-fi\.com/.test(url)) {
+        gtag('event', 'donate_click', { store: 'ko-fi', link_url: url });
+      }
+    });
+  </script>
+  <script src="/consent.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Garmin Apps &amp; Watch Faces — NoTech Studios</title>
+  <meta name="description" content="Free Garmin games, apps and watch faces from NoTech Studios, including a barometer face, an aviation altimeter, cockpit gauges and sunrise and sunset faces. No ads, no tracking, and no phone needed." />
+  <link rel="canonical" href="https://www.notechstudios.com/garmin/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.notechstudios.com/garmin/" />
+  <meta property="og:title" content="Free Garmin Apps &amp; Watch Faces — NoTech Studios" />
+  <meta property="og:description" content="Free Garmin games, apps and watch faces. No ads, no tracking." />
+  <meta property="og:image" content="https://www.notechstudios.com/garmin/img/weather-glass.png" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0d0d0d; color: #d8d8d8; line-height: 1.6; }
+    header { background: #111; border-bottom: 1px solid #222; padding: 28px 24px; text-align: center; }
+    header a { color: #f0f0f0; text-decoration: none; font-weight: 700; font-size: 1.1rem; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 24px 48px; }
+    h1 { color: #f0f0f0; font-size: 2rem; letter-spacing: -0.5px; margin-bottom: 8px; }
+    .intro { color: #999; font-size: 0.95rem; margin-bottom: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .face { background: #131313; border: 1px solid #1f1f1f; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; }
+    .face img { width: 100%; aspect-ratio: 1; border-radius: 10px; background: #000; display: block; }
+    .face h2 { color: #f0f0f0; font-size: 1.05rem; margin: 14px 0 4px; }
+    .face p { font-size: 0.88rem; color: #999; flex: 1; }
+    .face .watches { font-size: 0.78rem; color: #666; margin: 10px 0 12px; }
+    .get { display: inline-block; text-align: center; background: #1f1f1f; border: 1px solid #333; color: #f0f0f0; text-decoration: none; font-weight: 600; font-size: 0.88rem; padding: 9px 14px; border-radius: 8px; }
+    .get:hover { background: #2a2a2a; }
+    h3 { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #777; margin: 32px 0 12px; }
+    .soon { color: #777; font-size: 0.9rem; }
+    .note { color: #777; font-size: 0.85rem; margin-top: 28px; }
+    .note a { color: #6aa8ff; }
+    footer { border-top: 1px solid #1a1a1a; text-align: center; padding: 24px; font-size: 0.8rem; color: #444; }
+    footer a { color: #666; }
+  </style>
+</head>
+<body>
+<header><a href="https://www.notechstudios.com/">NoTech Studios</a></header>
+<main>
+  <h1>Garmin Apps &amp; Watch Faces</h1>
+  <p class="intro">Free games, apps and watch faces for Garmin watches, on the Connect IQ Store. Everything runs on the watch itself, so there's no phone app or internet needed, and no ads or tracking.</p>
+
+  <h3>Games</h3>
+  <p class="soon">Coming soon.</p>
+
+  <h3>Apps</h3>
+  <p class="soon">Coming soon.</p>
+
+  <h3>Watch Faces</h3>
+  <div class="grid">
+    <div class="face">
+      <img src="img/weather-glass.png" alt="Weather Glass watch face" loading="lazy" />
+      <h2>Weather Glass</h2>
+      <p>A classic analog face with an antique barometer at six o'clock. The needle swings between RAIN, CHANGE and FAIR, with a set hand showing where it was three hours ago.</p>
+      <div class="watches">Round Garmin watches with a barometer</div>
+      <a class="get" data-app="weather-glass" href="https://apps.garmin.com/apps/0e6554eb-09c4-4fa8-b2e5-d5d74848de9b">Get it on Connect IQ</a>
+    </div>
+    <div class="face">
+      <img src="img/altimeter.png" alt="Altimeter watch face" loading="lazy" />
+      <h2>Altimeter</h2>
+      <p>An analog face inspired by the aviation altimeter, with a striped altitude drum, a pressure window at three o'clock, and the temperature and date.</p>
+      <div class="watches">Round Garmin watches with a barometer</div>
+      <a class="get" data-app="altimeter" href="https://apps.garmin.com/apps/8e6439bb-1b9c-4dac-bd95-32ed65af7cee">Get it on Connect IQ</a>
+    </div>
+    <div class="face">
+      <img src="img/cockpit.png" alt="Cockpit watch face" loading="lazy" />
+      <h2>Cockpit</h2>
+      <p>A small instrument panel: large digital time above three round gauges with amber needles for altitude, pressure and temperature.</p>
+      <div class="watches">Round Garmin watches with a barometer</div>
+      <a class="get" data-app="cockpit" href="https://apps.garmin.com/apps/984215ea-233d-4915-a407-9f363607ef39">Get it on Connect IQ</a>
+    </div>
+    <div class="face">
+      <img src="img/telemetry.png" alt="Telemetry watch face" loading="lazy" />
+      <h2>Telemetry</h2>
+      <p>A heads-up-display style face: a large time with live pressure, altitude and temperature, each with a 3-hour graph so you can see where it's heading.</p>
+      <div class="watches">Round Garmin watches with a barometer</div>
+      <a class="get" data-app="telemetry" href="https://apps.garmin.com/apps/8552df44-70ad-42d2-b49a-4602452a5bf2">Get it on Connect IQ</a>
+    </div>
+    <div class="face">
+      <img src="img/daylight.png" alt="Daylight watch face" loading="lazy" />
+      <h2>Daylight</h2>
+      <p>A simple digital face with a 24-hour sun ring. A gold arc marks today's daylight, and a small sun travels along it from your sunrise to your sunset.</p>
+      <div class="watches">Most round Garmin watches</div>
+      <a class="get" data-app="daylight" href="https://apps.garmin.com/apps/982d1f48-8ceb-4f50-a692-9bde19c24b1a">Get it on Connect IQ</a>
+    </div>
+    <div class="face">
+      <img src="img/night-shift.png" alt="Night Shift watch face" loading="lazy" />
+      <h2>Night Shift</h2>
+      <p>An elegant serif face whose colour follows the sun: peach at dawn, white by day, amber at dusk and deep red at night, easy on your eyes in the dark.</p>
+      <div class="watches">Most round Garmin watches</div>
+      <a class="get" data-app="night-shift" href="https://apps.garmin.com/apps/af88bdf5-5b80-4acb-b3b2-413b56c8b677">Get it on Connect IQ</a>
+    </div>
+  </div>
+  <p class="note">Looking for Android apps and games? See <a href="https://www.notechstudios.com/">everything from NoTech Studios</a>.</p>
+</main>
+<footer>
+  &copy; 2026 NoTech Studios &nbsp;·&nbsp; <a href="https://www.notechstudios.com/privacy/">Privacy Policy</a> &nbsp;·&nbsp; <a href="https://www.notechstudios.com/press/">Press Kit</a>
+</footer>
+</body>
+</html>

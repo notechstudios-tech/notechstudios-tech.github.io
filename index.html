@@ -27,6 +27,8 @@
         gtag('event', 'store_click', { app: m[2], store: 'itch.io', link_url: url });
       } else if (/\.itch\.io/.test(url)) {
         gtag('event', 'store_click', { app: 'all-games', store: 'itch.io', link_url: url });
+      } else if (/apps\.garmin\.com/.test(url)) {
+        gtag('event', 'store_click', { app: a.getAttribute('data-app') || '', store: 'garmin', link_url: url });
       } else if (/ko-fi\.com/.test(url)) {
         gtag('event', 'donate_click', { store: 'ko-fi', link_url: url });
       }
@@ -164,6 +166,20 @@
       line-height: 1.5;
     }
 
+    .faces {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 4px 40px 8px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .faces a { text-decoration: none; color: inherit; text-align: center; }
+    .faces img { width: 100%; aspect-ratio: 1; border-radius: 12px; display: block; transition: transform 0.15s; }
+    .faces a:hover img { transform: scale(1.03); }
+    .faces span { display: block; font-size: 0.85rem; color: #aaa; margin-top: 6px; }
+    .faces-note { max-width: 720px; margin: 0 auto; padding: 4px 40px 14px; font-size: 0.875rem; color: #888; }
+
     .about {
       max-width: 720px;
       margin: 0 auto;
@@ -225,7 +241,7 @@
     <img class="logo" src="logo.png" alt="NoTech Studios logo" />
     <div>
       <h1>NoTech Studios</h1>
-      <p>Independent apps &amp; games for Android and the web</p>
+      <p>Independent apps &amp; games for Android, Garmin and the web</p>
     </div>
   </div>
 </header>
@@ -280,9 +296,17 @@
   </a>
 </div>
 
+<div class="section-title"><span>Garmin Apps &amp; Watch Faces</span><a class="section-link" href="https://www.notechstudios.com/garmin/">See all &rarr;</a></div>
+<p class="faces-note">Free games, apps and watch faces for Garmin watches on the Connect IQ Store. No phone app or internet needed.</p>
+<div class="faces">
+  <a href="https://www.notechstudios.com/garmin/"><img src="garmin/img/weather-glass.png" alt="Weather Glass watch face" loading="lazy" /><span>Weather Glass</span></a>
+  <a href="https://www.notechstudios.com/garmin/"><img src="garmin/img/altimeter.png" alt="Altimeter watch face" loading="lazy" /><span>Altimeter</span></a>
+  <a href="https://www.notechstudios.com/garmin/"><img src="garmin/img/night-shift.png" alt="Night Shift watch face" loading="lazy" /><span>Night Shift</span></a>
+</div>
+
 <div class="section-title">About</div>
 <div class="about">
-  <p>NoTech Studios is an independent developer making free apps and games for Android and the web. No ads, no accounts, and nothing tracks you. Download the apps straight from GitHub (or keep them updated with Obtainium), and play the games here or on itch.io. Questions or feedback? <a href="mailto:notechstudios@gmail.com">notechstudios@gmail.com</a></p>
+  <p>NoTech Studios is an independent developer making free apps and games for Android and the web, plus watch faces and apps for Garmin. No ads, no accounts, and nothing tracks you. Download the apps straight from GitHub (or keep them updated with Obtainium), and play the games here or on itch.io. Questions or feedback? <a href="mailto:notechstudios@gmail.com">notechstudios@gmail.com</a></p>
 </div>
 
 <div class="support">

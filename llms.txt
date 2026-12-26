@@ -1,6 +1,6 @@
 # NoTech Studios
 
-> NoTech Studios is an independent developer of free Android apps and games. No ads, no accounts, no tracking. Apps install from GitHub releases (APK) or through Obtainium; games are also on itch.io. They are not on Google Play.
+> NoTech Studios is an independent developer of free Android apps and games, and free Garmin watch faces and apps. No ads, no accounts, no tracking. Apps install from GitHub releases (APK) or through Obtainium; games are also on itch.io. They are not on Google Play.
 
 ## Apps
 
@@ -25,6 +25,17 @@
 - [Quest of the Last Machine](https://www.notechstudios.com/quest-of-the-last-machine-releases/): Narrated point-and-click adventure. Play in the browser on itch.io, or on Android.
 - [Stardomain Strike](https://www.notechstudios.com/stardomain-releases/): Turn-based space conquest game for Android.
 - [Ballerz Jam Ultimate Edition](https://www.notechstudios.com/ballerz-releases/): Arcade tap game with 98 levels, for Android.
+
+## Garmin watch faces
+
+All free on the Garmin Connect IQ Store; everything runs on the watch, with no phone app or internet needed. Overview: [Garmin Apps & Watch Faces](https://www.notechstudios.com/garmin/)
+
+- [Weather Glass](https://apps.garmin.com/apps/0e6554eb-09c4-4fa8-b2e5-d5d74848de9b): Classic analog face with an antique barometer (RAIN / CHANGE / FAIR) and a 3-hour set hand. Round Garmin watches with a barometer.
+- [Altimeter](https://apps.garmin.com/apps/8e6439bb-1b9c-4dac-bd95-32ed65af7cee): Analog face styled on an aviation altimeter, with an altitude drum and pressure window. Barometer watches.
+- [Cockpit](https://apps.garmin.com/apps/984215ea-233d-4915-a407-9f363607ef39): Digital time above three needle gauges for altitude, pressure and temperature. Barometer watches.
+- [Telemetry](https://apps.garmin.com/apps/8552df44-70ad-42d2-b49a-4602452a5bf2): HUD-style face with live pressure, altitude and temperature, each with a 3-hour graph. Barometer watches.
+- [Daylight](https://apps.garmin.com/apps/982d1f48-8ceb-4f50-a692-9bde19c24b1a): Digital face with a 24-hour sun ring showing today's sunrise and sunset. Most round Garmin watches.
+- [Night Shift](https://apps.garmin.com/apps/af88bdf5-5b80-4acb-b3b2-413b56c8b677): Serif face whose colour follows the sun, turning deep red at night. Most round Garmin watches.
 
 ## Optional
 
