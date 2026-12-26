@@ -4,12 +4,19 @@
 
 ## Apps
 
+- [Unshroud](https://www.notechstudios.com/unshroud-releases/): Free Android scanner for what's around you, receive-only and on-device. Devices on your Wi-Fi (with new-device alerts), Wi-Fi and Bluetooth nearby with distance, trackers following you (AirTag, Tile, SmartTag), a rental sweep for hidden cameras and ultrasonic beacons, drone Remote ID, cell towers with a 2G-downgrade warning, GPS jamming checks, router security and known vulnerabilities (opt-in NVD lookup). Android 10+.
 - [LockCaster](https://www.notechstudios.com/lockcaster-releases/): Free Android media player. It plays videos, music, photos and PDFs from the phone, USB drives and network shares (SMB, WebDAV), and casts to TVs (Chromecast, Roku, Fire TV, DLNA). It also opens VeraCrypt containers and Cryptomator vaults, decrypting in memory only. Android 10+.
 - [Range Gauge](https://www.notechstudios.com/range-gauge-releases/): Measures the distance to an object using the phone camera and ARCore depth, with night vision and digital zoom. Works offline. Android 7+ with ARCore.
 - [Onlight](https://www.notechstudios.com/onlight-releases/): Flashlight controlled by voice ("turn on", "turn off"), with strobe (0–10 Hz), Morse code of spoken words, and a light that flashes along with your voice. Works offline. Android 6+.
 
 ## Guides
 
+- [How to Check a Hotel Room or Airbnb for Hidden Cameras with Your Phone](https://www.notechstudios.com/unshroud-releases/guides/find-hidden-cameras/)
+- [How to Find Hidden Night-Vision Cameras with Your Phone's Camera](https://www.notechstudios.com/unshroud-releases/guides/hidden-camera-infrared/)
+- [How to See Who's Connected to Your Wi-Fi on Android](https://www.notechstudios.com/unshroud-releases/guides/whos-on-my-wifi/)
+- [How to Get an Alert When a New Device Joins Your Wi-Fi](https://www.notechstudios.com/unshroud-releases/guides/new-device-alert/)
+- [How to Tell if an AirTag or Other Tracker Is Following You on Android](https://www.notechstudios.com/unshroud-releases/guides/tracker-following-me/)
+- [How to See Drones Flying Near You with Your Phone (Remote ID)](https://www.notechstudios.com/unshroud-releases/guides/drones-near-me/)
 - [How to open a VeraCrypt container on Android](https://www.notechstudios.com/lockcaster-releases/guides/veracrypt-android/)
 - [How to open a Cryptomator vault on Android](https://www.notechstudios.com/lockcaster-releases/guides/cryptomator-android/)
 - [How to play media from a NAS, router USB drive or Nextcloud on Android](https://www.notechstudios.com/lockcaster-releases/guides/network-drive-android/)

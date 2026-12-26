@@ -31,6 +31,46 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.notechstudios.com/unshroud-releases/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.notechstudios.com/unshroud-releases/guides/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.notechstudios.com/unshroud-releases/guides/find-hidden-cameras/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.notechstudios.com/unshroud-releases/guides/hidden-camera-infrared/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.notechstudios.com/unshroud-releases/guides/whos-on-my-wifi/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.notechstudios.com/unshroud-releases/guides/new-device-alert/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.notechstudios.com/unshroud-releases/guides/tracker-following-me/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.notechstudios.com/unshroud-releases/guides/drones-near-me/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.notechstudios.com/lockcaster-releases/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

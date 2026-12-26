@@ -90,6 +90,7 @@
     <tr><td>Onlight</td><td>None</td><td>Flashlight/camera, microphone</td></tr>
     <tr><td>Range Gauge</td><td>None</td><td>Camera</td></tr>
     <tr><td>LockCaster</td><td>Yes, only to destinations you choose</td><td>Camera, microphone, notifications</td></tr>
+    <tr><td>Unshroud</td><td>Only for checks you run or turn on</td><td>Location, nearby devices, camera, microphone, NFC, notifications</td></tr>
   </table>
 
   <h3>Quest of the Last Machine, Ballerz Jam Ultimate Edition and Stardomain Strike</h3>
@@ -129,6 +130,37 @@
     <li><strong>Notifications:</strong> show that playback, sharing or an unlocked container is active.</li>
   </ul>
   <p>The LockCaster app for Fire TV only receives what you cast to it from your own phone on your home network.</p>
+
+  <h3 id="unshroud">Unshroud</h3>
+  <p>Unshroud shows the wireless world around you: the devices on your network, Wi-Fi networks, Bluetooth devices, drones, cell towers and satellites nearby, and room checks for hidden cameras. It is receive-only: it reads what devices already broadcast to anyone nearby, or publish on the network you're connected to, and what your phone's radios receive. It never guesses passwords, breaks into devices or reads other people's traffic. NoTech Studios has no server for Unshroud and receives nothing from it.</p>
+  <p><strong>What it sends over the internet.</strong> Nothing by default, except for these, each only when you use it:</p>
+  <ul>
+    <li><strong>Maker lookup</strong> (off until you allow it in Settings): tapping "Identify online" sends the first half of a device's hardware address (the part that identifies the manufacturer) to macvendors.com.</li>
+    <li><strong>Known security holes</strong> (off until you allow it in Settings): sends a device's maker and model name, nothing else, to the US National Vulnerability Database (services.nvd.nist.gov). Results are kept on your phone for a week.</li>
+    <li><strong>Speed test</strong>, when you run it: downloads a test file from Cloudflare's speed-test service.</li>
+    <li><strong>Internet health</strong>: to show the route to the internet, Unshroud sends short, time-limited pings toward Cloudflare's public address (1.1.1.1), tries one connection to Cloudflare's IPv6 address, and looks up one made-up name through your normal name lookups (DNS) to check they aren't being redirected.</li>
+    <li><strong>Traffic inspection</strong>, while you have it running: your phone's own traffic passes through a VPN that runs on your phone only, so Unshroud can show which apps connect where. While it's on, your phone's name lookups are sent to Google Public DNS (8.8.8.8). Nothing is sent to us. Captures you save stay on your phone.</li>
+  </ul>
+  <p><strong>Permissions, and what they're used for:</strong></p>
+  <ul>
+    <li><strong>Location:</strong> Android requires it for Wi-Fi scans, Bluetooth scans and the list of nearby cell towers, and Unshroud uses it to show how far away a drone is and for the satellite view. Your location is kept only if you turn on tracker alerts or the places &amp; sightings log (below). "Allow all the time" is needed only for checks that run while the app is closed.</li>
+    <li><strong>Nearby devices (Wi-Fi and Bluetooth):</strong> to see networks, Bluetooth devices and drones.</li>
+    <li><strong>Camera:</strong> only on the camera light check screen, to spot infrared lights of night-vision cameras. Frames are analysed on your phone and never saved or sent.</li>
+    <li><strong>Microphone:</strong> only on the hidden sounds screen and during a rental sweep, to listen for ultrasonic beacons. Sound is analysed a tenth of a second at a time and thrown away. Nothing is recorded, kept or sent.</li>
+    <li><strong>NFC:</strong> only on the read-a-tag screen. Unshroud shows what an open tag holds (a link, a contact, a Wi-Fi network name; a Wi-Fi password is never shown). Bank, transit and building cards are only named: for a bank card, Unshroud reads its public list of payment apps to name the card type, and never reads the card number or any account details. Nothing read is kept.</li>
+    <li><strong>Notifications:</strong> for the alerts you turn on (new devices, a tracker following you, a drone nearby, your phone pushed onto 2G, new Wi-Fi near home, your router changing).</li>
+  </ul>
+  <p><strong>What it keeps, only on your phone:</strong></p>
+  <ul>
+    <li>Names, notes and types you give devices, items you pin, your home network's known devices and when they joined, and your settings.</li>
+    <li>When the devices on your home network were online, and how quickly your router answered over the last 24 hours.</li>
+    <li>If you turn on tracker alerts: sightings of trackers with your approximate location, for 24 hours.</li>
+    <li>If you turn on the places &amp; sightings log: the Wi-Fi networks, Bluetooth devices and drones around you and roughly where you were, for 30 days. Your own paired devices aren't logged. Turning the log off erases it.</li>
+    <li>If you turn on new-Wi-Fi-near-home alerts: the names of the Wi-Fi networks heard from home.</li>
+    <li>The cell towers your phone has connected to (their identifiers), to tell a new tower from a familiar one.</li>
+    <li>Rooms you measure with the Wi-Fi coverage map, and when your paired Bluetooth items were last heard (and roughly where, if location is allowed).</li>
+  </ul>
+  <p>"Erase everything" in Unshroud's Settings removes all of it, and uninstalling the app does too. Unshroud has no account, no analytics and no advertising.</p>
 
   <h3>Where you get the apps</h3>
   <p>Downloads are served by GitHub, and may also be available through Obtainium, itch.io or other app stores. Those services handle the download under their own privacy policies (for example <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's</a> and <a href="https://itch.io/docs/legal/privacy-policy">itch.io's</a>). We only see total download counts, never who downloaded.</p>
