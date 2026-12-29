@@ -33,10 +33,25 @@
 - [Stardomain Strike](https://www.notechstudios.com/stardomain-releases/): Turn-based space conquest game for Android.
 - [Ballerz Jam Ultimate Edition](https://www.notechstudios.com/ballerz-releases/): Arcade tap game with 98 levels, for Android.
 
-## Garmin watch faces
+## Garmin games, apps and watch faces
 
 All free on the Garmin Connect IQ Store; everything runs on the watch, with no phone app or internet needed. Overview: [Garmin Apps & Watch Faces](https://www.notechstudios.com/garmin/)
 
+### Games
+- [Starlane – Space Shooter](https://apps.garmin.com/apps/edfda1ed-c9df-47ba-9887-9bb5e6ff5f4a): Space shooter with an 8-beacon campaign and bosses, Survival and Interceptor modes, and 8 stacking weapons. Round AMOLED Garmin watches.
+
+### Apps
+- [Back to Here – Find My Car & Pins](https://apps.garmin.com/apps/b75ec33e-cc7a-405c-9259-dd6dba6b59a8): Save a pin, then an arrow and distance lead you back to it (car finder, campsite, trailhead). Up to 30 pins.
+- [Area Measure](https://apps.garmin.com/apps/56c9aa0e-e688-4c55-83eb-a83f7e71fbfa): Walk the edge of a lawn, garden or field for its area (acres, hectares), perimeter and side lengths, with a ± margin.
+- [Anchor Alarm](https://apps.garmin.com/apps/25a19f3c-dff3-40dd-b14d-6e2f846cd206): Anchor drag alarm with a swing circle and a strong buzz if the boat drags; filters out GPS jitter.
+- [Stay Together](https://apps.garmin.com/apps/4c9462ac-9bda-4e9a-9b32-f0dd49416b9d): Group finder linking nearby Garmin watches by radio, with no phone or signal: positions, falling-behind alerts and quick messages.
+- [Bubble Level](https://apps.garmin.com/apps/63fc2c11-555c-42cc-950d-cc8ac167e491): Spirit level with a bubble dial (flat) and a tube level (on edge).
+- [Any Moment – Random Timer](https://apps.garmin.com/apps/0caef3e1-b307-4ac8-af8c-5a5e25c65a82): Buzzes at a random moment in a range you set, once or on repeat; for reaction drills, surges and games.
+
+### Watch faces
+- [Countdown](https://apps.garmin.com/apps/bbd9d0af-0662-48cd-a99a-37e57dd5325f): Counts the days to a trip, race or big day, with up to four milestones. Most round Garmin watches.
+- [Longer Days](https://apps.garmin.com/apps/dd0f924d-0486-4284-92c7-84ad6610e02b): Today's day length and the daylight gained since yesterday, on a 24-hour day/night ring. Most round Garmin watches.
+- [Tundra](https://apps.garmin.com/apps/64a0b061-545a-4a3d-9f16-12052249bf87): Digital time inside an analog dial with triangle hands; hold to switch panels (steps, barometer, altitude, temperature, heart rate, daylight). Most round Garmin watches.
 - [Weather Glass](https://apps.garmin.com/apps/0e6554eb-09c4-4fa8-b2e5-d5d74848de9b): Classic analog face with an antique barometer (RAIN / CHANGE / FAIR) and a 3-hour set hand. Round Garmin watches with a barometer.
 - [Altimeter](https://apps.garmin.com/apps/8e6439bb-1b9c-4dac-bd95-32ed65af7cee): Analog face styled on an aviation altimeter, with an altitude drum and pressure window. Barometer watches.
 - [Cockpit](https://apps.garmin.com/apps/984215ea-233d-4915-a407-9f363607ef39): Digital time above three needle gauges for altitude, pressure and temperature. Barometer watches.
